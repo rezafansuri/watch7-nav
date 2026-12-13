@@ -5,13 +5,11 @@
     android:background="#000000"
     android:keepScreenOn="true">
 
-    <!-- Peta OSM (Online & Offline Cache) -->
     <org.osmdroid.views.MapView
         android:id="@+id/map"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
 
-    <!-- Panel Atas: Instruksi Belok + Jarak & Waktu -->
     <LinearLayout
         android:id="@+id/topPanel"
         android:layout_width="match_parent"
@@ -30,7 +28,7 @@
             android:layout_height="wrap_content"
             android:ellipsize="end"
             android:maxLines="2"
-            android:text="Tekan Mic & Ucapkan Tujuan"
+            android:text="Tekan Mic lalu Ucapkan Tujuan"
             android:textAlignment="center"
             android:textColor="#00E676"
             android:textSize="12sp"
@@ -41,12 +39,11 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
-            android:text="-- km • -- mnt"
+            android:text="-- km | -- mnt"
             android:textColor="#FFFFFF"
             android:textSize="11sp" />
     </LinearLayout>
 
-    <!-- Tombol Bawah: Voice Command -->
     <Button
         android:id="@+id/btnVoice"
         android:layout_width="130dp"
@@ -55,7 +52,7 @@
         android:layout_centerHorizontal="true"
         android:layout_marginBottom="16dp"
         android:backgroundTint="#1E88E5"
-        android:text="🎤 CARI ARAH"
+        android:text="CARI ARAH"
         android:textColor="#FFFFFF"
         android:textSize="11sp"
         android:textStyle="bold" />
